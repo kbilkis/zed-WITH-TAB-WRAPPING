@@ -58,7 +58,7 @@ pub fn compile(target: Target) -> Result<(), Box<dyn std::error::Error>> {
         "stable" => ("app-icon.ico", "Zed"),
         "preview" => ("app-icon-preview.ico", "Zed Preview"),
         "nightly" => ("app-icon-nightly.ico", "Zed Nightly"),
-        _ => ("app-icon-dev.ico", "Zed Dev"),
+        _ => ("app-icon-dev.ico", "Zed-wrap"),
     };
     let icon = resource_path(&std::path::Path::new(ICON_DIR).join(icon_filename));
     let extra_resource = match target {
